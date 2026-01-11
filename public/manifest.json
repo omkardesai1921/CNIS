@@ -1,0 +1,52 @@
+{
+    "name": "Climate-Nutrition Intelligence System",
+    "short_name": "CNIS",
+    "description": "Offline-first mobile app for ASHA workers to screen for malnutrition and climate-related health risks in tribal Maharashtra",
+    "start_url": "/",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#0f0f1a",
+    "theme_color": "#22c55e",
+    "lang": "mr",
+    "scope": "/",
+    "icons": [
+        {
+            "src": "/icons/icon-192x192.svg",
+            "sizes": "192x192",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        },
+        {
+            "src": "/icons/icon-512x512.svg",
+            "sizes": "512x512",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        },
+        {
+            "src": "/logo.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "maskable"
+        }
+    ],
+    "categories": [
+        "health",
+        "medical",
+        "utilities"
+    ],
+    "prefer_related_applications": false,
+    "shortcuts": [
+        {
+            "name": "New Screening",
+            "short_name": "Scan",
+            "description": "Start a new malnutrition screening",
+            "url": "/scan"
+        },
+        {
+            "name": "Vulnerability Map",
+            "short_name": "Map",
+            "description": "View climate vulnerability dashboard",
+            "url": "/vulnerability"
+        }
+    ]
+}
